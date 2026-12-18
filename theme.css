@@ -371,7 +371,6 @@ body {
 .titlebar,
 .titlebar-inner,
 .workspace-tab-header-container {
-  background-color: var(--cyber-chrome-bg) !important;
   border-color: var(--cyber-chrome-border);
   color: var(--cyber-chrome-text);
 }
